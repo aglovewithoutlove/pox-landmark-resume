@@ -1,8 +1,8 @@
-https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/spam-tlds-adblock-aggressive.txt
-- Last modified: 12 May 2026 19:47 UTC
-- Version: 2026.0512.1947.37
-- Syntax: AdBlock
-- Number of latin TLDs: 294 - punycode TLDs: 151
+https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/spam-tlds.txt
+- Last modified: 04 Dec 2026 22:05 UTC
+- Version: 2026.1204.2205.37
+- Syntax: AdGuard
+- Number of latin TLDs: 295 - punycode TLDs: 151
 ```
 diff -u mine hagezi
 ```
