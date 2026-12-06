@@ -11,6 +11,7 @@ Popular TLDs:
 ||*.biz^
 ||*.cc^
 ||*.download^
+||*.games^
 ||*.online^
 ||*.shop^
 ||*.site^
